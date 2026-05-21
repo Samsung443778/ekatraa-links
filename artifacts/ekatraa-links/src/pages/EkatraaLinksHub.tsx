@@ -113,7 +113,7 @@ export default function EkatraaLinksHub() {
                     {link.showOptions && link.type === "social" && (
                       <div className="mt-2 grid grid-cols-2 gap-3 animate-in fade-in slide-in-from-top-2 duration-200">
                         <a
-                          href="https://instagram.com"
+                          href="https://www.instagram.com/ekatraa.in?igsh=MWJlcWtzZDBmMW1kaw%3D%3D&utm_source=qr"
                           target="_blank"
                           rel="noopener noreferrer"
                           className="flex flex-col items-center justify-center gap-1.5 bg-zinc-800 hover:bg-gradient-to-br hover:from-[#833AB4] hover:via-[#FD1D1D] hover:to-[#FCB045] transition-all duration-300 px-3 py-3 rounded-xl border border-zinc-700 hover:border-transparent shadow-md hover:scale-[1.02]"
