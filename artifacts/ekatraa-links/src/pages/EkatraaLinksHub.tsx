@@ -25,7 +25,7 @@ export default function EkatraaLinksHub() {
     },
     {
       title: "Ekatraa Website",
-      url: "https://ekatraa.com",
+      url: "https://ekatraa.in",
       icon: "🌐",
     },
     {
