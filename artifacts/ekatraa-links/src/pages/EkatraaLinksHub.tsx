@@ -1,4 +1,5 @@
 import { useState } from "react";
+import logoUrl from "@assets/Frame_26_(1)_1779385828676.svg";
 
 export default function EkatraaLinksHub() {
   const [showCustomerOptions, setShowCustomerOptions] = useState(false);
@@ -38,9 +39,11 @@ export default function EkatraaLinksHub() {
 
       <div className="w-full max-w-xl relative z-10">
         <div className="bg-zinc-900/80 backdrop-blur-xl border border-zinc-800 rounded-3xl shadow-2xl p-8 text-center">
-          <div className="w-28 h-28 mx-auto rounded-full bg-gradient-to-br from-cyan-400 to-purple-600 flex items-center justify-center text-4xl shadow-lg mb-4">
-            🛒
-          </div>
+          <img
+            src={logoUrl}
+            alt="Ekatraa Logo"
+            className="w-36 h-36 mx-auto object-contain mb-4 drop-shadow-lg"
+          />
 
           <h1 className="text-4xl font-bold tracking-wide">
             EKATRAA
