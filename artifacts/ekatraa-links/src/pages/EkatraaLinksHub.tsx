@@ -124,7 +124,7 @@ export default function EkatraaLinksHub() {
                           <span className="font-medium text-sm">Instagram</span>
                         </a>
                         <a
-                          href="https://facebook.com"
+                          href="https://www.facebook.com/share/1DTy4jTe29/?mibextid=wwXIfr"
                           target="_blank"
                           rel="noopener noreferrer"
                           className="flex flex-col items-center justify-center gap-1.5 bg-zinc-800 hover:bg-[#1877F2] transition-all duration-300 px-3 py-3 rounded-xl border border-zinc-700 hover:border-transparent shadow-md hover:scale-[1.02]"
