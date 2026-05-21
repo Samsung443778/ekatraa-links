@@ -135,7 +135,7 @@ export default function EkatraaLinksHub() {
                           <span className="font-medium text-sm">Facebook</span>
                         </a>
                         <a
-                          href="https://linkedin.com"
+                          href="https://www.linkedin.com/company/ekatraabhubanswar-in/"
                           target="_blank"
                           rel="noopener noreferrer"
                           className="flex flex-col items-center justify-center gap-1.5 bg-zinc-800 hover:bg-[#0A66C2] transition-all duration-300 px-3 py-3 rounded-xl border border-zinc-700 hover:border-transparent shadow-md hover:scale-[1.02]"
