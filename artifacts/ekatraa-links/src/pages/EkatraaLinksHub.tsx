@@ -1,18 +1,23 @@
 import { useState } from "react";
 
 export default function EkatraaLinksHub() {
-  const [showAppOptions, setShowAppOptions] = useState(false);
+  const [showCustomerOptions, setShowCustomerOptions] = useState(false);
+  const [showVendorOptions, setShowVendorOptions] = useState(false);
 
   const links = [
     {
       title: "Ekatraa Customer App",
       icon: "📱",
       isExpandable: true,
+      showOptions: showCustomerOptions,
+      toggle: () => setShowCustomerOptions(!showCustomerOptions),
     },
     {
       title: "Ekatraa Vendor App",
-      url: "https://play.google.com",
       icon: "🛍️",
+      isExpandable: true,
+      showOptions: showVendorOptions,
+      toggle: () => setShowVendorOptions(!showVendorOptions),
     },
     {
       title: "Ekatraa Website",
@@ -51,7 +56,7 @@ export default function EkatraaLinksHub() {
                 return (
                   <div key={index}>
                     <button
-                      onClick={() => setShowAppOptions(!showAppOptions)}
+                      onClick={link.toggle}
                       className="group w-full flex items-center justify-between bg-zinc-800 hover:bg-gradient-to-r hover:from-cyan-500 hover:to-purple-600 transition-all duration-300 px-5 py-4 rounded-2xl border border-zinc-700 hover:border-transparent shadow-lg hover:scale-[1.02]"
                     >
                       <div className="flex items-center gap-4">
@@ -62,14 +67,14 @@ export default function EkatraaLinksHub() {
                       </div>
                       <span
                         className={`opacity-70 transition-transform duration-300 ${
-                          showAppOptions ? "rotate-180" : ""
+                          link.showOptions ? "rotate-180" : ""
                         }`}
                       >
                         ↓
                       </span>
                     </button>
 
-                    {showAppOptions && (
+                    {link.showOptions && (
                       <div className="mt-2 grid grid-cols-2 gap-3 animate-in fade-in slide-in-from-top-2 duration-200">
                         <a
                           href="https://play.google.com"
