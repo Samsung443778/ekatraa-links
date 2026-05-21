@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Ekatraa Links Hub"
+version = "1.0.0"
+id = "artifacts/ekatraa-links"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 20278
+
+[services.development]
+run = "pnpm --filter @workspace/ekatraa-links run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/ekatraa-links", "run", "build" ]
+publicDir = "artifacts/ekatraa-links/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "20278"
+BASE_PATH = "/"
